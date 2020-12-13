@@ -1,4 +1,4 @@
-Download CouchDB installation file from below link:
+Download CouchDB from from below link:
 
 For Mac:
 https://docs.couchdb.org/en/latest/install/mac.html#installation-using-the-apache-couchdb-native-application
