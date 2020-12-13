@@ -34,7 +34,7 @@ For Windows:
 
 pre. cd C:\Program Files\Couchbase\Server\bin
 
-To insert data into bucket:
+To insert sample data into bucket:
 
 pre. INSERT INTO `WebSite` (KEY, VALUE) VALUES ("UniqueKey", { "url" : "Url", "title" : "Title","description":"Description" });
 
