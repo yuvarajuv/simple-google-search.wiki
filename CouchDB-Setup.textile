@@ -39,4 +39,4 @@ CREATE PRIMARY INDEX ON WebSite;
 
 To Query table:
 
-select * from `WebSite`;
+bq. select * from `WebSite`;
