@@ -1,8 +1,8 @@
-*Download CouchDB from from below link:*
+*Download CouchDB from below link:*
 
-pre. For Mac: https://docs.couchdb.org/en/latest/install/mac.html#installation-using-the-apache-couchdb-native-application
+For Mac: "https://docs.couchdb.org/en/latest/install/mac.html#installation-using-the-apache-couchdb-native-application":https://docs.couchdb.org/en/latest/install/mac.html#installation-using-the-apache-couchdb-native-application
 
-pre. For Windows: https://docs.couchdb.org/en/stable/install/windows.html
+For Windows: "https://docs.couchdb.org/en/stable/install/windows.html":https://docs.couchdb.org/en/stable/install/windows.html
 
 *To create a bucket using CLI:*
 
