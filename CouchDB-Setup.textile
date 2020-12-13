@@ -18,9 +18,9 @@ pre. cd C:\Program Files\Couchbase\Server\bin
 
 Run the following command to create WebSite Bucket:
 
-pre. ./couchbase-cli bucket-create -c localhost:8091 --username admin \
- --password 123456 --bucket WebSite --bucket-type couchbase \
- --bucket-ramsize 100
+pre. ./couchbase-cli bucket-create -c localhost:8091 --username UserName \
+ --password Password --bucket WebSite --bucket-type couchbase \
+ --bucket-ramsize RamSizeInMB
 
 *Use cbq shell to query and update data from Couchbase Server:*
 
