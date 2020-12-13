@@ -34,6 +34,10 @@ For Windows:
 
 pre. cd C:\Program Files\Couchbase\Server\bin
 
+Run the following command to connect to the local query node
+
+pre. ./cbq -e http://localhost:8091 -u=UserName -p=Password
+
 To insert sample data into bucket:
 
 pre. INSERT INTO `WebSite` (KEY, VALUE) VALUES ("UniqueKey", { "url" : "Url", "title" : "Title","description":"Description" });
